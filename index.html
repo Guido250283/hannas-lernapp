@@ -239,7 +239,8 @@ input.ans:focus{border-color:#0f2a5c;box-shadow:0 0 0 4px #0f2a5c33}
 .mcard{border-color:#fff;background:#c8102e}
 .tcell,.mcard.up{background:#fff}
 .petopt.sel{border-color:#c8102e;background:#fdecef}
-.dark .x{}
+.gap{display:inline-block;min-width:3.2em;border-bottom:4px solid #c8102e;margin:0 4px}
+.sent{font-size:22px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -267,15 +268,40 @@ const SETS=[
 ['My birthday is in May.','Ich habe im Mai Geburtstag.'],
 ['on 5th August','am 5. August','','Du schreibst: on 5th August – du sagst: on the fifth of August',['on the fifth of August']]]},
 {id:'u1c',name:'Unit 1 · Part C',icon:'🔎',page:'S. 183',words:[
-['(to) find','finden','[faɪnd]'],['Are there any …?','Gibt es (irgendwelche) …?','[ˈeni]','Are there any English students at your school?'],['(to) spell','buchstabieren','[spel]'],['(to) work','arbeiten','[wɜːk]'],['(to) read','lesen','[riːd]'],['(to) watch','sich etwas anschauen; beobachten','[wɒtʃ]',"Can I watch a DVD? – Let's watch the seals."],
+['(to) find','finden','[faɪnd]','Max, find Nick!'],['Are there any …?','Gibt es (irgendwelche) …?','[ˈeni]','Are there any English students at your school?'],['(to) spell','buchstabieren','[spel]'],['(to) work','arbeiten','[wɜːk]'],['(to) read','lesen','[riːd]'],['(to) watch','sich etwas anschauen; beobachten','[wɒtʃ]',"Can I watch a DVD? – Let's watch the seals."],
 ['(to) look','(hin)schauen','','Look at the picture.'],['(to) see','sehen','','Can you see the cat?'],
 ['(to) fall asleep','einschlafen','[ˌfɔːl əˈsliːp]'],['place','Ort, Platz, Stelle','[pleɪs]','Plymouth is a great place.'],['this place','dieser Ort','','this break = diese Pause, this subject = dieses Fach'],
-["I don't know.",'Ich weiß (es) nicht.','','',['I do not know']],['(to) eat','essen','[iːt]'],['What colour …?','Welche Farbe …?'],['canteen','Kantine, (Schul-)Mensa','[kænˈtiːn]'],['gym','Turnhalle','[dʒɪm]'],["We're finished.",'Wir sind fertig.','[ˈfɪnɪʃt]',"We're finished. What can we do now?",['We are finished']],['back','zurück','[bæk]'],["we can't …",'wir können nicht …','[kɑːnt]',"I can speak English, but I can't speak French.",['we cannot']],['(to) win','gewinnen','[wɪn]'],['him','ihn; ihm','[hɪm]',"Let's help him."],['winner','Gewinner/in, Sieger/in','[ˈwɪnə]'],
-['everyday','Alltags-','[ˈevrideɪ]'],['workbook','Arbeitsheft','[ˈwɜːkbʊk]'],['page','Seite','[peɪdʒ]','What page are we on? = Auf welcher Seite sind wir?'],['toilet','Toilette','[ˈtɔɪlət]','Betonung auf der ersten Silbe: TOI-let'],["What's for homework?",'Was haben wir als Hausaufgabe auf?','[ˈhəʊmwɜːk]','',['What is for homework']],['homework','Hausaufgabe(n)','[ˈhəʊmwɜːk]','homework hat keinen Plural: Where is your homework?'],
-["There aren't any …",'Es gibt/sind keine …','[ˈeni]',"No, there aren't any cats in my photo.",['There are not any']],['in German/English','auf Deutsch/Englisch','','',['in German','in English']]]},
+["I don't know.",'Ich weiß (es) nicht.','','',['I do not know']],['(to) eat','essen','[iːt]'],['What colour …?','Welche Farbe …?'],['canteen','Kantine, (Schul-)Mensa','[kænˈtiːn]'],['gym','Turnhalle','[dʒɪm]'],["We're finished.",'Wir sind fertig.','[ˈfɪnɪʃt]',"We're finished. What can we do now?",['We are finished']],['back','zurück','[bæk]'],["we can't …",'wir können nicht …','[kɑːnt]',"I can speak English, but I can't speak French.",['we cannot']],['(to) win','gewinnen','[wɪn]'],['him','ihn; ihm','[hɪm]',"Look, there's Sam. Can you see him? Let's help him."],['winner','Gewinner/in, Sieger/in','[ˈwɪnə]'],
+['everyday','Alltags-','[ˈevrideɪ]'],['workbook','Arbeitsheft','[ˈwɜːkbʊk]'],['page','Seite','[peɪdʒ]','What page are we on? = Auf welcher Seite sind wir?'],['toilet','Toilette','[ˈtɔɪlət]','Betonung auf der ersten Silbe: TOI-let'],["What's for homework?",'Was haben wir als Hausaufgabe auf?','[ˈhəʊmwɜːk]','Do your homework now. = Mach jetzt deine Hausaufgaben.',['What is for homework']],['homework','Hausaufgabe(n)','[ˈhəʊmwɜːk]','homework hat keinen Plural: Where is your homework? = Wo sind deine Hausaufgaben?'],
+["There aren't any …",'Es gibt/sind keine …','[ˈeni]',"There are two cats in my photo. Are there any cats in your photo? – No, there aren't any cats in my photo.",['There are not any']],['in German/English','auf Deutsch/Englisch','','',['in German','in English']]]},
 {id:'u2',name:'Unit 2 · Chaos at the corner shop',icon:'🏪',page:'S. 184',words:[
-['chaos','Chaos','[ˈkeɪɒs]'],['corner shop','Laden an der Ecke; Tante-Emma-Laden','[ˈkɔːnə ʃɒp]'],['master','Meister/in','[ˈmɑːstə]'],['yoghurt','Joghurt','[ˈjɒɡət]','Englisch mit y, Deutsch mit J'],['little','klein','[ˈlɪtl]','This is Lily, my little sister.'],['always','immer','[ˈɔːlweɪz]'],['group','Gruppe','[ɡruːp]','a group of boys/girls'],['that group','die Gruppe (dort), jene Gruppe','[ðæt], [ðət]'],['(to) swim','schwimmen','[swɪm]'],['like boys','wie Jungen','[laɪk]'],['swimmer','Schwimmer/in','[ˈswɪmə]'],['(to) be good at kung fu','gut Kung-Fu können','','Are you good at football?',['be good at kung-fu']],['feeling','Gefühl','[ˈfiːlɪŋ]'],['angry','wütend','[ˈæŋɡri]'],['happy','glücklich, froh','[ˈhæpi]',"She's happy. – He isn't happy."],['surprised','überrascht','[səˈpraɪzd]'],['(to) act out','vorspielen'],['the next picture','das nächste Bild','[nekst]','the next question = die nächste Frage'],
+['chaos','Chaos','[ˈkeɪɒs]'],['corner shop','Laden an der Ecke; Tante-Emma-Laden','[ˈkɔːnə ʃɒp]'],['master','Meister/in','[ˈmɑːstə]'],['yoghurt','Joghurt','[ˈjɒɡət]','Englisch mit y, Deutsch mit J'],['little','klein','[ˈlɪtl]','This is Lily, my little sister.'],['always','immer','[ˈɔːlweɪz]'],['group','Gruppe','[ɡruːp]','a group of boys/girls = eine Gruppe Jungen/Mädchen'],['that group','die Gruppe (dort), jene Gruppe','[ðæt], [ðət]'],['(to) swim','schwimmen','[swɪm]'],['like boys','wie Jungen','[laɪk]'],['swimmer','Schwimmer/in','[ˈswɪmə]'],['(to) be good at kung fu','gut Kung-Fu können','','Are you good at football?',['be good at kung-fu']],['feeling','Gefühl','[ˈfiːlɪŋ]'],['angry','wütend','[ˈæŋɡri]'],['happy','glücklich, froh','[ˈhæpi]',"She's happy. – He isn't happy."],['surprised','überrascht','[səˈpraɪzd]'],['(to) act out','vorspielen'],['the next picture','das nächste Bild','[nekst]','the next question = die nächste Frage'],
 ['man','Mann','[mæn]','Plural: men'],['men','Männer','[men]','one man – two men'],['woman','Frau','[ˈwʊmən]','Plural: women'],['women','Frauen','[ˈwɪmɪn]','one woman – two women']]}];
+
+/* Lückentext aus der 3. Spalte: [Vokabel (en), Satz mit ___, Lösung, falsche Antworten, weitere richtige Schreibweisen] */
+const CLOZE=[
+["(to) find","Max, ___ Nick!","find",["read","spell","win"]],
+["Are there any …?","___ there any English students at your school?","Are",["Is","Have","Do"]],
+["place","Plymouth is a great ___.","place",["month","hour","winner"]],
+["We're finished.","___ finished. What can we do now?","We're",["Were","Us","Wir"],["We are"]],
+["we can't …","I can speak English, but I ___ speak French.","can't",["cant","not","aren't"],["cannot","can not"]],
+["him","Look, there's Sam. Can you see him? Let's help ___.","him",["he","his","she"]],
+["page","What ___ are we on?","page",["gym","toilet","winner"]],
+["homework","Do your ___ now.","homework",["homeworks","toilet","winner"]],
+["homework","Where ___ your homework?","is",["are","am","be"]],
+["(to) look","___ at the picture.","Look",["See","Watch","Find"]],
+["(to) see","Can you ___ the cat?","see",["look","win","work"]],
+["(to) watch","Can I ___ a DVD?","watch",["look","spell","win"]],
+["There aren't any …","No, there ___ any cats in my photo.","aren't",["isn't","not","am not"],["are not"]],
+["little","This is Lily, my ___ sister.","little",["always","month","swim"]],
+["group","a ___ of boys/girls","group",["gym","page","man"]],
+["(to) be good at kung fu","Are you ___ at football?","good",["well","best","goodly"]],
+["happy","He ___ happy.","isn't",["aren't","not","no"],["is not"]],
+["men","one man – two, three, four ___","men",["mans","man","mens"]],
+["women","one woman – two, three, four ___","women",["womans","woman","womens"]],
+["My birthday is in May.","My birthday is ___ May.","in",["on","at","by"]],
+["When's your birthday?","When's your ___?","birthday",["birth","birthdays","month"]],
+["on 5th August","My birthday is in August. ___ 5th August.","On",["In","At","By"]]];
 
 /* ============ Zustand ============ */
 const PETS=[{e:'🐶',n:'Winston',t:'Corgi'},{e:'🐱',n:'Molly',t:'Katze'},{e:'🦊',n:'Freddy',t:'Fuchs'},{e:'🐻',n:'Teddy',t:'Bär'}];
@@ -290,6 +316,8 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a
 const pet=()=>PETS[S.pet]||PETS[0];
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 const WORDS=[];SETS.forEach(s=>s.words=s.words.map(([en,de,ph,ex,alt])=>{const w={en,de,ph:ph||'',ex:ex||'',alt:alt||[],set:s.id,id:s.id+':'+en};WORDS.push(w);return w;}));
+const CL=[];CLOZE.forEach(([en,s,a,wr,alt])=>{const w=WORDS.find(x=>x.en===en);if(!w)throw new Error('Cloze: '+en);CL.push(Object.assign({},w,{cl:true,s,a,wr,calt:alt||[]}));});
+const clPool=id=>id==='all'?CL:id==='hard'?CL.filter(c=>S.box[c.id]!=null&&S.box[c.id]<2):CL.filter(c=>c.set===id);
 const boxOf=w=>S.box[w.id]||0; /* 0 neu, 1-2 wird geübt, 3 sitzt */
 const known=list=>list.filter(w=>boxOf(w)>=3).length;
 const listFor=id=>id==='all'?WORDS:id==='hard'?WORDS.filter(w=>S.box[w.id]!=null&&S.box[w.id]<2):SETS.find(s=>s.id===id).words;
@@ -323,7 +351,7 @@ function renderCard(){window.scrollTo(0,0);const w=L.queue[0];
   const enSide=`<div class="word" lang="en">${esc(w.en)}</div>${w.ph?`<div class="ph">${esc(w.ph)}</div>`:''}`,deSide=`<div class="word">${esc(w.de)}</div>`;
   app.innerHTML=topbar()+`<div class="taskhead light"><span>${esc(nameFor(SEL))}</span><span>${L.done} / ${L.total}</span></div>
 <div class="row"><button class="btn ${en?'sec':'ghost light'}" id="dEn">Englisch → Deutsch</button><button class="btn ${en?'ghost light':'sec'}" id="dDe">Deutsch → Englisch</button></div>
-<button class="flash ${L.flip?'back':''}" id="card">${L.flip?`${en?deSide+'<hr>'+enSide:enSide+'<hr>'+deSide}${w.ex?`<div class="ex">${esc(w.ex)}</div>`:''}`:`${en?enSide:deSide}<div class="tap">Antippen zum Umdrehen</div>`}</button>
+<button class="flash ${L.flip?'back':''}" id="card">${L.flip?`${en?deSide+'<hr>'+enSide:enSide+'<hr>'+deSide}${w.ex?`<div class="ex">${esc(w.ex)}</div>`:''}`:`${en?enSide+(w.ex?`<div class="ex">${esc(w.ex)}</div>`:''):deSide}<div class="tap">Antippen zum Umdrehen</div>`}</button>
 ${en||L.flip?'<div class="row"><button class="btn sec wide" id="sp">🔊 Anhören</button></div>':''}
 ${L.flip?'<div class="row"><button class="btn ghost light" id="no">🔁 Nochmal</button><button class="btn" id="yes">✅ Wusste ich</button></div>':''}
 <div class="row"><button class="btn ghost wide light" onclick="showMap()">Zurück</button></div>`;
@@ -339,42 +367,49 @@ function showQuizMenu(){leaveGame();window.scrollTo(0,0);
 <div class="row"><button class="btn wide" onclick="startQuiz('choice')">👆 Auswählen (1 👑)</button></div>
 <div class="row"><button class="btn wide" onclick="startQuiz('listen')">👂 Hören und auswählen (1 👑)</button></div>
 <div class="row"><button class="btn wide" onclick="startQuiz('write')">⌨️ Englisch schreiben (2 👑)</button></div>
+<p class="small" style="margin:14px 0 0">Beispielsätze aus dem Buch (3. Spalte):</p>
+<div class="row"><button class="btn sec wide" onclick="startQuiz('cloze')">🧩 Lückentext auswählen (1 👑)</button></div>
+<div class="row"><button class="btn sec wide" onclick="startQuiz('clozew')">✏️ Lückentext schreiben (2 👑)</button></div>
 <div class="row"><button class="btn ghost wide" onclick="showMap()">Zurück</button></div></div>`;}
-function startQuiz(mode){const pool=listFor(SEL);if(!pool.length)return showMap();
+function startQuiz(mode){const cz=mode==='cloze'||mode==='clozew',pool=cz?clPool(SEL):listFor(SEL);if(!pool.length){if(cz)return toast('Zu diesem Thema gibt es im Buch keine Beispielsätze. Wähle ein anderes Thema oder „Alle Vokabeln“.');return showMap();}
   const list=shuffle(pool).sort((a,b)=>boxOf(a)-boxOf(b)).slice(0,ROUND);
   Q={mode,sel:SEL,list:shuffle(list),i:0,ok:0,wrong:[],earned:0};renderQ();}
 function options(w,key){const own=SETS.find(s=>s.id===w.set).words,seen=[w[key]],out=[w[key]];
   const month=x=>/^(January|February|March|April|May|June|July|August|September|October|November|December)$/.test(x.en);
   const cand=[...shuffle(own.filter(x=>month(x)===month(w))),...shuffle(WORDS)];
   for(const c of cand){if(out.length>=4)break;if(c.de===w.de||c.en===w.en||seen.includes(c[key]))continue;seen.push(c[key]);out.push(c[key]);}return shuffle(out);}
+function clozeBody(w){const head=`<p class="q">Ergänze den Satz.</p><div class="word sent" lang="en">${esc(w.s).replace('___','<span class="gap"></span>')}</div>`;
+  if(Q.mode==='clozew')return head+`<input class="ans" id="in" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreibe hier …"><div class="row"><button class="btn wide" id="chk">Prüfen ✨</button></div>`;
+  return head+`<div class="opts">${shuffle([w.a,...w.wr]).map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;}
 function renderQ(){window.scrollTo(0,0);const w=Q.list[Q.i];Q.locked=false;Q.tries=0;
   const dir=Q.mode==='listen'?'en':Q.mode==='write'?'de':pick(['en','de']);Q.key=dir==='en'?'de':'en';
   let body;
-  if(Q.mode==='write')body=`<p class="q">Wie heißt das auf Englisch?</p><div class="word">${esc(w.de)}</div><input class="ans" id="in" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreibe hier …"><div class="row"><button class="btn wide" id="chk">Prüfen ✨</button></div>`;
+  if(w.cl)body=clozeBody(w);
+  else if(Q.mode==='write')body=`<p class="q">Wie heißt das auf Englisch?</p><div class="word">${esc(w.de)}</div><input class="ans" id="in" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreibe hier …"><div class="row"><button class="btn wide" id="chk">Prüfen ✨</button></div>`;
   else body=`<p class="q">${Q.mode==='listen'?'Was hörst du? Wähle die deutsche Bedeutung.':dir==='en'?'Was bedeutet das auf Deutsch?':'Wie heißt das auf Englisch?'}</p>${Q.mode==='listen'?'<div class="row"><button class="btn sec wide" id="sp">🔊 Nochmal hören</button></div>':`<div class="word">${esc(w[dir])}</div>`}<div class="opts">${options(w,Q.key).map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
   app.innerHTML=topbar()+`<div class="card"><div class="taskhead"><span class="tag">Frage ${Q.i+1} von ${Q.list.length}</span><span>✅ ${Q.ok}</span></div>${body}<div class="fb" id="fb"></div></div><div class="row"><button class="btn ghost wide light" id="quit">Abbrechen</button></div>`;
   $('#quit').onclick=()=>confirmBox('Abfrage wirklich abbrechen?',showMap);
   if($('#sp'))$('#sp').onclick=()=>say(w.en);if(Q.mode==='listen')say(w.en);
-  if(Q.mode==='write'){$('#chk').onclick=checkWrite;$('#in').onkeydown=e=>{if(e.key==='Enter')checkWrite();};}
-  else app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(Q.locked)return;const good=b.dataset.v===w[Q.key];b.classList.add(good?'right':'wrong');if(!good)app.querySelectorAll('.opt').forEach(x=>{if(x.dataset.v===w[Q.key])x.classList.add('right');});finish(good);});}
+  if(Q.mode==='write'||Q.mode==='clozew'){$('#chk').onclick=checkWrite;$('#in').onkeydown=e=>{if(e.key==='Enter')checkWrite();};}
+  else app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(Q.locked)return;const T=w.cl?w.a:w[Q.key],good=b.dataset.v===T;b.classList.add(good?'right':'wrong');if(!good)app.querySelectorAll('.opt').forEach(x=>{if(x.dataset.v===T)x.classList.add('right');});finish(good);});}
 function norm(s){return String(s).replace(/[’´`]/g,"'").replace(/\(to\)/gi,'').replace(/[…?.!,]/g,'').replace(/\s+/g,' ').trim().replace(/^to /i,'');}
 function answers(w){return [w.en,...w.alt].map(norm);}
-function checkWrite(){if(Q.locked)return;const w=Q.list[Q.i],v=norm($('#in').value);if(!v)return;const a=answers(w);
+function checkWrite(){if(Q.locked)return;const w=Q.list[Q.i],v=norm($('#in').value);if(!v)return;const a=w.cl?[w.a,...w.calt].map(norm):answers(w);
   if(a.includes(v))return finish(true);
   const low=a.map(x=>x.toLowerCase()),f=$('#fb');
-  if(low.includes(v.toLowerCase())){if(Q.tries++<2){f.className='fb show hint';f.innerHTML='Fast! Achte auf <b>Groß- und Kleinschreibung</b>.';return;}}
+  if(low.includes(v.toLowerCase())){if(w.cl)return finish(true);if(Q.tries++<2){f.className='fb show hint';f.innerHTML='Fast! Achte auf <b>Groß- und Kleinschreibung</b>.';return;}}
   else if(Q.tries++<1){const t=a[0];f.className='fb show hint';f.innerHTML=`Noch nicht ganz. Tipp: Es beginnt mit <b>„${esc(t.slice(0,t.length>3?2:1))}…“</b>`;return;}
   finish(false);}
 function finish(good){Q.locked=true;const w=Q.list[Q.i],f=$('#fb');const first=Q.tries===0;
-  if(good){Q.ok++;const g=Q.mode==='write'?2:1;S.gems+=g;Q.earned+=g;S.box[w.id]=first?Math.min(3,boxOf(w)+(Q.mode==='write'?2:1)):Math.max(1,boxOf(w));sparkle(innerWidth/2,260,8);}
+  if(good){Q.ok++;const g=(Q.mode==='write'||Q.mode==='clozew')?2:1;S.gems+=g;Q.earned+=g;S.box[w.id]=first?Math.min(3,boxOf(w)+(Q.mode==='write'?2:1)):Math.max(1,boxOf(w));sparkle(innerWidth/2,260,8);}
   else{S.box[w.id]=0;Q.wrong.push(w);}
   save();f.className='fb show '+(good?'good':'sol');
-  f.innerHTML=`${good?pick(['Great!','Well done!','Super!','Brilliant!','Yes!']):'Nicht schlimm, merk dir:'}<br><b>${esc(w.en)}</b> = ${esc(w.de)}${w.ex?`<br><small>${esc(w.ex)}</small>`:''}<div class="row"><button class="btn sec" id="sp2">🔊</button><button class="btn" id="nx">Weiter ➜</button></div>`;
+  f.innerHTML=`${good?pick(['Great!','Well done!','Super!','Brilliant!','Yes!']):'Nicht schlimm, merk dir:'}${w.cl?`<br><b>${esc(w.s.replace('___',w.a))}</b><br><small>${esc(w.en)} = ${esc(w.de)}</small>`:`<br><b>${esc(w.en)}</b> = ${esc(w.de)}${w.ex?`<br><small>${esc(w.ex)}</small>`:''}`}<div class="row"><button class="btn sec" id="sp2">🔊</button><button class="btn" id="nx">Weiter ➜</button></div>`;
   const i=$('#in');if(i){i.readOnly=true;i.blur();$('#chk').disabled=true;}
-  $('#sp2').onclick=()=>say(w.en);$('#nx').onclick=()=>{Q.i++;Q.i<Q.list.length?renderQ():endQuiz();};f.scrollIntoView({behavior:'smooth',block:'nearest'});}
+  $('#sp2').onclick=()=>say(w.cl?w.s.replace('___',w.a):w.en);$('#nx').onclick=()=>{Q.i++;Q.i<Q.list.length?renderQ():endQuiz();};f.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function endQuiz(){window.scrollTo(0,0);const p=Q.ok/Q.list.length,st=p>=.9?3:p>=.7?2:p>=.5?1:0;
   const ms=Q.list.length>=5?st*120000:0;addPlay(ms);S.rounds++;S.stars[Q.sel]=Math.max(S.stars[Q.sel]||0,st);save();
-  app.innerHTML=topbar()+`<div class="card center"><div class="bigstars">${'⭐'.repeat(st)}${'☆'.repeat(3-st)}</div><h2>${Q.ok} von ${Q.list.length} richtig</h2><p class="q">+${Q.earned} 👑</p>${earnHtml(ms)}${Q.wrong.length?`<h3>Das üben wir nochmal:</h3>${Q.wrong.map(w=>`<div class="review"><b>${esc(w.en)}</b> = ${esc(w.de)}</div>`).join('')}`:''}<div class="row"><button class="btn" id="ag">Nochmal</button><button class="btn sec" onclick="showMap()">Startseite</button></div></div>`;
+  app.innerHTML=topbar()+`<div class="card center"><div class="bigstars">${'⭐'.repeat(st)}${'☆'.repeat(3-st)}</div><h2>${Q.ok} von ${Q.list.length} richtig</h2><p class="q">+${Q.earned} 👑</p>${earnHtml(ms)}${Q.wrong.length?`<h3>Das üben wir nochmal:</h3>${Q.wrong.map(w=>`<div class="review"><b>${esc(w.cl?w.s.replace('___',w.a):w.en)}</b>${w.cl?'':' = '+esc(w.de)}</div>`).join('')}`:''}<div class="row"><button class="btn" id="ag">Nochmal</button><button class="btn sec" onclick="showMap()">Startseite</button></div></div>`;
   const m=Q.mode;$('#ag').onclick=()=>{SEL=Q.sel;startQuiz(m);};if(st)sparkle(innerWidth/2,220,24);}
 
 /* ============ Eltern ============ */
